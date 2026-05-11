@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Gaurav developer profile visual</title>
+  <desc id="desc">A premium dark developer portrait with code panels, a monogram, and cyan AI network accents.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f2338"/>
+      <stop offset="48%" stop-color="#07111f"/>
+      <stop offset="100%" stop-color="#102a3d"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.133 0 0 0 0 0.827 0 0 0 0 0.933 0 0 0 0.72 0"/>
+      <feBlend in="SourceGraphic" mode="screen"/>
+    </filter>
+    <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse">
+      <path d="M54 0H0v54" fill="none" stroke="#22d3ee" stroke-opacity=".10" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="900" rx="26" fill="url(#background)"/>
+  <rect width="900" height="900" rx="26" fill="url(#grid)"/>
+  <path d="M118 248h268a30 30 0 0 1 30 30v180a30 30 0 0 1-30 30H118a30 30 0 0 1-30-30V278a30 30 0 0 1 30-30Z" fill="#0f172a" fill-opacity=".72" stroke="#22d3ee" stroke-opacity=".24"/>
+  <path d="M514 170h260a30 30 0 0 1 30 30v150a30 30 0 0 1-30 30H514a30 30 0 0 1-30-30V200a30 30 0 0 1 30-30Z" fill="#0f172a" fill-opacity=".68" stroke="#22d3ee" stroke-opacity=".24"/>
+  <path d="M512 548h270a30 30 0 0 1 30 30v142a30 30 0 0 1-30 30H512a30 30 0 0 1-30-30V578a30 30 0 0 1 30-30Z" fill="#0f172a" fill-opacity=".72" stroke="#22d3ee" stroke-opacity=".24"/>
+  <circle cx="450" cy="450" r="202" fill="#081827" stroke="#22d3ee" stroke-opacity=".35" stroke-width="2"/>
+  <circle cx="450" cy="450" r="156" fill="none" stroke="url(#cyan)" stroke-opacity=".62" stroke-width="3" stroke-dasharray="16 18"/>
+  <circle cx="450" cy="450" r="112" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".45"/>
+  <text x="450" y="492" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="138" font-weight="800" fill="url(#cyan)" filter="url(#glow)">G</text>
+  <g fill="none" stroke-linecap="round" stroke-width="8" opacity=".92">
+    <path d="M146 310h88" stroke="#22d3ee"/>
+    <path d="M146 354h182" stroke="#e5edf8" stroke-opacity=".6"/>
+    <path d="M146 398h132" stroke="#34d399"/>
+    <path d="M546 232h156" stroke="#e5edf8" stroke-opacity=".62"/>
+    <path d="M546 276h92" stroke="#22d3ee"/>
+    <path d="M546 320h194" stroke="#34d399"/>
+    <path d="M544 612h176" stroke="#22d3ee"/>
+    <path d="M544 656h116" stroke="#e5edf8" stroke-opacity=".62"/>
+    <path d="M544 700h204" stroke="#34d399"/>
+  </g>
+  <g fill="#22d3ee" filter="url(#glow)">
+    <circle cx="238" cy="612" r="10"/>
+    <circle cx="322" cy="692" r="8"/>
+    <circle cx="222" cy="736" r="7"/>
+    <circle cx="674" cy="452" r="9"/>
+    <circle cx="750" cy="476" r="7"/>
+    <circle cx="702" cy="390" r="8"/>
+  </g>
+  <g fill="none" stroke="#22d3ee" stroke-opacity=".5" stroke-width="2">
+    <path d="M238 612l84 80-100 44"/>
+    <path d="M674 452l76 24-48-86"/>
+    <path d="M386 450H298M514 450h160"/>
+  </g>
+  <path d="M170 126h190M540 812h170" stroke="url(#cyan)" stroke-width="6" stroke-linecap="round" opacity=".72"/>
+</svg>

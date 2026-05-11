@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1180" role="img" aria-labelledby="title desc">
+  <title id="title">Campus memory placeholder</title>
+  <desc id="desc">An abstract campus-inspired photo placeholder with cyan accents.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#10324a"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#07111f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1180" rx="34" fill="url(#sky)"/>
+  <circle cx="690" cy="210" r="110" fill="#22d3ee" opacity=".22"/>
+  <path d="M130 840 450 620l320 220v190H130z" fill="#0f172a" opacity=".92"/>
+  <path d="M230 830V520h440v310" fill="#12233a" stroke="#22d3ee" stroke-opacity=".32" stroke-width="6"/>
+  <path d="M180 520h540L450 340z" fill="url(#accent)" opacity=".82"/>
+  <path d="M300 615h85v120h-85zM515 615h85v120h-85zM405 805h90v225h-90z" fill="#07111f" stroke="#22d3ee" stroke-opacity=".36" stroke-width="4"/>
+  <path d="M94 986c156-54 276-54 356 0s199 54 356 0v194H94z" fill="#22d3ee" opacity=".12"/>
+  <path d="M120 1002c150-42 260-42 330 0s180 42 330 0" fill="none" stroke="#34d399" stroke-opacity=".7" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1040" role="img" aria-labelledby="title desc">
+  <title id="title">Outdoor memory placeholder</title>
+  <desc id="desc">An abstract outdoor journey photo placeholder with mountains and glowing sky.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#10324a"/>
+      <stop offset="58%" stop-color="#07111f"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="mountain" x1="0" x2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1040" rx="34" fill="url(#bg)"/>
+  <circle cx="675" cy="210" r="120" fill="#22d3ee" opacity=".25"/>
+  <circle cx="675" cy="210" r="70" fill="#e5edf8" opacity=".16"/>
+  <path d="M0 790 230 520l185 210 120-145 365 350v105H0z" fill="#07111f"/>
+  <path d="M92 795 308 535l210 260" fill="none" stroke="url(#mountain)" stroke-width="9" stroke-linecap="round" opacity=".72"/>
+  <path d="M455 776 590 610l230 236" fill="none" stroke="#22d3ee" stroke-width="8" stroke-linecap="round" opacity=".65"/>
+  <path d="M160 912c146-58 298-58 456 0" fill="none" stroke="#34d399" stroke-width="8" stroke-linecap="round" opacity=".66"/>
+  <path d="M110 960c200-42 424-42 680 0" fill="none" stroke="#22d3ee" stroke-width="5" stroke-linecap="round" opacity=".38"/>
+</svg>
